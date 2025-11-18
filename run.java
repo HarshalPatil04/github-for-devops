@@ -1,6 +1,6 @@
 public class run {
     public static void main(String[] args){
-        System.out.println("Goog Morning");
+        System.out.println("Good Morning");
     }
     
 }
